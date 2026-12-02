@@ -1,4 +1,4 @@
-<p align="center"><img src="assets/fig1_compare.gif" width="620" alt="Code-as-Agent vs hand-crafted agents, animating over evolution iterations"></p>
+<p align="center"><img src="assets/fig1_compare.gif" width="100%" alt="Code-as-Agent vs hand-crafted agents, animating over evolution iterations"></p>
 
 <h1 align="center">Code-as-Agent: A Meta-Agent Automatically Evolving T2I Agents as Executable Programs</h1>
 
