@@ -15,9 +15,8 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Preprint-2026-blue.svg" alt="Preprint">
-  <img src="https://img.shields.io/badge/arXiv-coming_soon-lightgrey.svg" alt="arXiv">
-  <img src="https://img.shields.io/badge/Code-coming_soon-lightgrey.svg" alt="Code">
-  <a href="https://github.com/PolyU-VCLab"><img src="https://img.shields.io/badge/PolyU--VCLab-GitHub-181717.svg" alt="Lab"></a>
+  <a href="https://arxiv.org/abs/2612.03558"><img src="https://img.shields.io/badge/arXiv-2612.03558-b31b1b.svg" alt="arXiv"></a>
+  <a href="https://github.com/PolyU-VCLab/CodeasAgent"><img src="https://img.shields.io/badge/PolyU--VCLab-GitHub-181717.svg" alt="PolyU-VCLab GitHub"></a>
   <a href="https://www.apache.org/licenses/LICENSE-2.0"><img src="https://img.shields.io/badge/License-Apache--2.0-blue.svg" alt="License"></a>
 </p>
 
@@ -107,12 +106,14 @@ One evolved agent per generator (`Qwen-Image-2.1`, `Gemini-3.1-Flash-Image`), wi
 
 ## 📝 Citation
 
+Paper: **arXiv:2612.03558** — <https://arxiv.org/abs/2612.03558>
+
 ```bibtex
 @article{code_as_agent_2026,
   title   = {Code-as-Agent: A Meta-Agent Automatically Evolving T2I Agents as Executable Programs},
   author  = {Zhang, Zhengqiang and Yi, Qiaosi and Sun, Lingchen and
              Kong, Xiangtao and Wu, Rongyuan and Zhang, Lei},
-  journal = {arXiv preprint},
+  journal = {arXiv preprint arXiv:2612.03558},
   year    = {2026}
 }
 ```
